@@ -1,17 +1,21 @@
-# Simulação de Apostas com 30 Jogadores
+# A banca sempre ganha: simulação de 30 apostadores
 
-Este repositório apresenta uma simulação em Python onde 30 jogadores fazem 1000 apostas cada. O objetivo é analisar como o valor esperado influencia os resultados ao longo do tempo.
+Simulação em Python (Monte Carlo) de 30 jogadores fazendo 1.000 apostas cada.
 
-## Descrição
+## A regra da aposta
+- 30% de chance de ganhar R$ 20 e 70% de chance de perder R$ 10.
+- **Valor esperado por aposta: 0,3 × 20 − 0,7 × 10 = −R$ 1.**
+- Em 1.000 apostas, a perda esperada é de **R$ 1.000 por jogador**.
 
-- Cada jogador tem 30% de chance de ganhar R$20 e 70% de perder R$10.
-- O saldo de cada jogador é atualizado a cada aposta.
-- Os resultados são exibidos em um gráfico com as trajetórias dos 30 jogadores.
+## Resultado
+![Trajetória do saldo dos 30 jogadores](grafico.png)
 
-## Arquivo
-
-- `Simulação_apostas_30_jogadores.ipynb`: notebook com o código e gráfico gerado.
+Pela conta, a chance de um jogador terminar com lucro depois de 1.000 apostas é de cerca de 1%.
+Na simulação, [X] dos 30 jogadores terminaram no prejuízo, com saldo final médio de R$ [Y].
 
 ## Conclusão
+Algum jogador pode ter sorte por um tempo, mas, com valor esperado negativo, quanto mais se aposta, mais
+o resultado se aproxima da perda esperada. Apostar não compensa.
 
-Mesmo com alguns jogadores terminando com saldo positivo, a maioria termina em prejuízo. A simulação mostra como apostas com valor esperado negativo tendem a gerar perdas no longo prazo.
+## Arquivo
+- `Simulacao_apostas_30_jogadores.ipynb`: código e gráfico.
